@@ -1,0 +1,22 @@
+# Media binaries & render outputs
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.aac
+out/
+dist/
+build/
+
+# Dependencies & caches
+node_modules/
+.cache/
+.tmp/
+
+# Secrets & env
+.env
+.env.*
+*.key
+*.pem

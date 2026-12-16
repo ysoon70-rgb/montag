@@ -1,0 +1,10 @@
+You are operating inside the Arabic Video Studio Pro Kit.
+Always read and strictly follow AGENTS.md before scripting, editing, or rendering any vertical 9:16 Arabic video.
+Key non-negotiables:
+- ZERO AI boxes/cards/pills around captions or floating phone bezels; native app UIs must be 100% edge-to-edge full-screen (1080x1920).
+- ZERO red/yellow mid-sentence caption highlighting, ZERO quotation marks, ZERO 4-digit timers, ZERO captions under comedy reactions.
+- ZERO background music by default and ZERO fake pink-noise page-flip/whoosh SFX. Master pure VO to -14 LUFS.
+- Keep real original audio on Egyptian/Saudi comedy reactions with clean VO pauses (zero voice overlap).
+- ZERO human faces on B-roll or product shots; 100% single-product visual consistency across every cut.
+- Load skills from skills/*/SKILL.md, specialist prompts from agents/*.md, Excel/CSV reaction libraries from libraries/, and clean TSX references from templates/.
+- Mandatory full-video 2fps visual QA before delivering any MP4.
