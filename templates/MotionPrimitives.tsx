@@ -18,9 +18,9 @@ import { noise2D } from '@remotion/noise';
  * 4. Icon physics -> Scale overshoot 0% -> 110% -> 100% (weighty settle).
  * 5. Text physics -> Slide up + fade with ThmanyahSans / ThmanyahSerifDisplay.
  * 6. Living Camera -> Constant 100% -> 105% slow drift so no frame is dead.
- * 7. Fixed RTL Direction -> Right-to-Left natural Arabic flow & RTL Wipe.
- * 8. Match-Cut Bridge -> Icon scales seamlessly into next scene backdrop.
- * 9. Unified Icons -> @phosphor-icons/react (one stroke family across every video).
+ * 7. Fixed RTL Direction -> Right-to-Left natural Arabic flow (NO page-flip or curtain wipes!).
+ * 8. Match-Cut Bridge -> Icon scales seamlessly into next scene backdrop (direct rhythmic cuts only).
+ * 9. Unified Icons -> Hugeicons (@iconify-json/hugeicons + @iconify/react — refined geometric strokes).
  */
 
 /** Smooth After Effects F9 ease-out curve (fast launch, silky long settle) */
@@ -95,7 +95,7 @@ export const CameraDrift: React.FC<{
 /**
  * Icon Overshoot Entrance: 0% -> 110% -> 100% over `enterFrames` (default 12f),
  * staggered by `delay`, with fast synced unified exit (`exitFrames` = 8f).
- * Use exclusively with @phosphor-icons/react for 100% consistent stroke weight.
+ * Use exclusively with Hugeicons (@iconify-json/hugeicons) for 100% consistent stroke geometry.
  */
 export const IconOvershoot: React.FC<{
   delay?: number;
@@ -231,7 +231,7 @@ export const ArabicTextRise: React.FC<{
 };
 
 /**
- * Staggered 3-Point List (1 unified Phosphor icon per point, entering sequentially
+ * Staggered 3-Point List (1 unified Hugeicon per point, entering sequentially
  * with identical overshoot + rise animation, ZERO boxes around items!).
  */
 export const StaggeredPointRow: React.FC<{
@@ -333,36 +333,34 @@ export const MatchCutIconBridge: React.FC<{
 };
 
 /**
- * Fixed Arabic Right-to-Left (RTL) Wipe with subtle directional motion blur.
- * Enforces consistent Right -> Left motion language across the entire video.
+ * Subtle Seamless Cross-Fade / Match-Cut Dissolve (6 frames).
+ * NOTE: Full-screen page-flip & curtain wipe transitions are PERMANENTLY BANNED
+ * because they feel like a PowerPoint slideshow. Use direct rhythmic cuts,
+ * MatchCutIconBridge, or this ultra-brief opacity dissolve instead.
  */
-export const RTLWipeOverlay: React.FC<{
-  duration?: number;
-  color?: string;
-}> = ({ duration = 12, color = '#0A0B0E' }) => {
+export const SeamlessSceneFade: React.FC<{
+  duration: number;
+  fadeInFrames?: number;
+  fadeOutFrames?: number;
+  children: React.ReactNode;
+}> = ({ duration, fadeInFrames = 5, fadeOutFrames = 5, children }) => {
   const frame = useCurrentFrame();
-  const mid = Math.floor(duration / 2);
-  // Sweeps cleanly from Right (+100%) across Center (0%) out to Left (-100%)
-  const translateX = interpolate(frame, [0, mid, duration], [105, 0, -105], {
+  const fadeIn = interpolate(frame, [0, fadeInFrames], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
-    easing: EASE_BRIDGE,
+    easing: EASE_ENTER,
   });
-  const opacity = interpolate(frame, [0, 2, duration - 2, duration], [0, 1, 1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
-  if (opacity <= 0.01) return null;
+  const fadeOut = interpolate(
+    frame,
+    [Math.max(fadeInFrames, duration - fadeOutFrames), duration],
+    [1, 0],
+    {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+      easing: EASE_EXIT,
+    }
+  );
   return (
-    <AbsoluteFill
-      style={{
-        backgroundColor: color,
-        transform: `translate3d(${translateX}%, 0, 0)`,
-        opacity,
-        boxShadow: '0 0 90px 40px rgba(0,0,0,0.65)',
-        pointerEvents: 'none',
-        zIndex: 45,
-      }}
-    />
+    <AbsoluteFill style={{ opacity: fadeIn * fadeOut }}>{children}</AbsoluteFill>
   );
 };

@@ -29,8 +29,8 @@
    - **One Scene = One Idea** (`2–4s` ads, `4–8s` stories), arc: `Hook -> Problem -> Solution/Story (2–4 scenes) -> Proof -> CTA`.
    - **Fixed Arabic RTL Flow:** Right → Left consistently; carry a **Match-Cut Bridge element** (`MatchCutIconBridge`) between key scenes so the video feels like ONE continuous piece.
    - **Strict Layer Stagger (`2–4f`):** Background (`f=0`) -> Title (`f=3`) -> Icon (`f=6`) -> Subtext (`f=9`).
-   - **Unified Icon Standard:** Exclusively **`@phosphor-icons/react`** (`duotone`, `bold`, or `light` — one consistent weight per video, NEVER mix icon packs!). Icon enters `0% -> 110% -> 100%` overshoot (`IconOvershoot`); text enters slide-up + fade (`ArabicTextRise`); **all elements exit together faster (`6–10f`)**.
-   - **ZERO Linear Easing:** Always use `EASE_ENTER` (`cubic-bezier(0.22, 1, 0.36, 1)`) over `10–15f`, `EASE_EXIT` over `6–10f`, constant `100% -> 105%` `CameraDrift`, motion blur on fast launches, max `1–2` transition motifs per video, locked `30fps` end-to-end. Always reuse `templates/MotionPrimitives.tsx` + `templates/ThmanyahFontStyles.tsx`.
+   - **Unified Icon Standard:** Exclusively **`Hugeicons`** (`@iconify-json/hugeicons` + `@iconify/react` — official Figma plugin *Hugeicons*, `+6,140` refined geometric icons; NEVER mix icon packs! Always extract a tiny per-video JSON subset instead of bundling the full JSON). Icon enters `0% -> 110% -> 100%` overshoot (`IconOvershoot`); text enters slide-up + fade (`ArabicTextRise`); **all elements exit together faster (`6–10f`)**.
+   - **ZERO Linear Easing & ZERO Page-Flip / Curtain Wipes:** Always use `EASE_ENTER` (`cubic-bezier(0.22, 1, 0.36, 1)`) over `10–15f`, `EASE_EXIT` over `6–10f`, constant `100% -> 105%` `CameraDrift`, motion blur on fast launches, locked `30fps` end-to-end. **NEVER use page-flip or dark wipe curtains** between scenes — use direct rhythmic cuts, `MatchCutIconBridge`, or `SeamlessSceneFade` (`5f`). Always reuse `templates/MotionPrimitives.tsx` + `templates/ThmanyahFontStyles.tsx`.
 
 ---
 
@@ -61,7 +61,7 @@
 ---
 
 ## 4. Repository Map (Read These Skills & Libraries)
-- **Skills:** `skills/remotion-motion-pro/SKILL.md`, `skills/human-arabic-scripting/SKILL.md`, `skills/ffmpeg-mastering/SKILL.md`, `skills/egypt-market-production-kit/SKILL.md`, `skills/ad-research-monid/SKILL.md`, `skills/brand-kit-20click/SKILL.md`
+- **Skills:** `skills/motion-choreography-bible/SKILL.md`, `skills/remotion-motion-pro/SKILL.md`, `skills/human-arabic-scripting/SKILL.md`, `skills/ffmpeg-mastering/SKILL.md`, `skills/egypt-market-production-kit/SKILL.md`, `skills/ad-research-monid/SKILL.md`, `skills/brand-kit-20click/SKILL.md`
 - **Specialist Roles:** `agents/creative-director.md`, `agents/motion-engineer.md`, `agents/video-qa-reviewer.md`
 - **Excel & Audited Libraries:** `libraries/Saudi_Reactions_Library.xlsx`, `libraries/Egypt_Reactions_Library.xlsx`, `libraries/Saudi_Reactions_Audit_Complete.csv`, `libraries/Egypt_Reactions_Clarified.csv`, `libraries/Production_Room_20Styles_References.csv`
 - **Reference Remotion Templates:** `templates/TabooCinemaComposition.tsx`, `templates/PaymobComposition.tsx`, `templates/EgyptStoryComposition.tsx`, `templates/BazookaComposition.tsx`

@@ -11,7 +11,7 @@
 ├── CLAUDE.md                           # نقطة دخول تلقائية لـ Claude Code / Claude Projects
 ├── .cursorrules                        # نقطة دخول تلقائية لـ Cursor
 ├── skills/
-│   ├── motion-choreography-bible/SKILL.md # دستور الحركة السموذ (Ease + ارتداد + Stagger + أيقونات Phosphor الموحدة + شاشات حقيقية)
+│   ├── motion-choreography-bible/SKILL.md # دستور الحركة السموذ (Ease + ارتداد + Stagger + أيقونات Hugeicons الموحدة + بدون تقليب صفحات + شاشات حقيقية)
 │   ├── remotion-motion-pro/SKILL.md    # هندسة الموشن السينمائي (صفر مربعات + Film Burn + Light Leaks + Kling AI)
 │   ├── human-arabic-scripting/SKILL.md # كتابة الهوكات والسكربتات البشرية (سعودي + مصري + 20 ستايل)
 │   ├── ffmpeg-mastering/SKILL.md       # ماستر صوتي -14 LUFS (بدون موسيقى) + فحص بصري 2fps
@@ -34,7 +34,7 @@
 └── fonts/
     └── thmanyah/                       # خط ثمانية الرسمي المعتمد (Sans + Serif Display + Serif Text بـ woff2 و otf)
 └── templates/
-    ├── MotionPrimitives.tsx            # محرك الحركة الموحد (CameraDrift + IconOvershoot + ArabicTextRise + MatchCutBridge + RTLWipe)
+    ├── MotionPrimitives.tsx            # محرك الحركة الموحد (CameraDrift + IconOvershoot + ArabicTextRise + MatchCutBridge + SeamlessSceneFade)
     ├── ThmanyahFontStyles.tsx          # مكوّن تحميل خط ثمانية الجاهز مباشرة في Remotion
     ├── TabooCinemaComposition.tsx      # قالب العطور السينمائي (Kling AI + Focus-Pull + Film Burn + صفر مربعات)
     ├── PaymobComposition.tsx           # قالب الشركات B2B (واتساب أصلي + دفع + بنك CIB ملء الشاشة)
@@ -56,5 +56,5 @@
 
 ## الحزم البرمجية الموصى بها لـ Remotion
 ```bash
-npm install remotion @remotion/cli @remotion/noise @remotion/transitions @remotion/light-leaks @remotion/motion-blur @remotion/captions @phosphor-icons/react gl-transitions
+npm install remotion @remotion/cli @remotion/noise @remotion/transitions @remotion/light-leaks @remotion/motion-blur @remotion/captions @iconify/react @iconify-json/hugeicons gl-transitions
 ```
