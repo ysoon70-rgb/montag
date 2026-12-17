@@ -9,7 +9,7 @@ import { staticFile } from 'remotion';
  * - 'ThmanyahSerifDisplay' (300, 400, 500, 700, 900) -> Luxury cinema headlines (perfumes, storytelling, editorial)
  * - 'ThmanyahSerifText'    (300, 400, 500, 700, 900) -> Editorial sublines and narrative copy
  *
- * Copy `fonts/thmanyah/*/woff2/*.woff2` into your Remotion project's `public/fonts/thmanyah/` folder.
+ * Copy `fonts/thmanyah/<family>/woff2/*.woff2` into your Remotion project's `public/fonts/thmanyah/` folder.
  */
 export const ThmanyahFontStyles: React.FC = () => {
   return (
