@@ -23,6 +23,14 @@
    - Every visual cut must literally match what the voiceover says (e.g. if VO says "two tiny pieces", the box must show ONLY 2 tiny pieces — never a pile of chicken; if VO is about perfume, NEVER open with street cars).
 5. **Silky Frosted Glass Blur (Never Ugly Mosaic Blocks):**
    - When concealing a competitor logo or softening an opening frame, prefer full-frame silky frosted glass (`backdrop-filter: blur(20px)`) or clean natural blur over blocky pixel-mosaic squares.
+6. **Real Contextual Screens on Phones & Laptops (NEVER Fake AI Charts):**
+   - Whenever generating or shooting any image/video featuring a phone, laptop, tablet, or monitor, the screen MUST display a real, recognizable interface directly tied to the ad's topic (e.g. YouTube Studio, TikTok Ads Manager, Shopify Orders, CIB / Al Rajhi Bank app, WhatsApp Business, or the client's actual website) — NEVER generic glowing AI graphs or abstract lines.
+7. **Motion Choreography Physics & Unified Icon Library (`skills/motion-choreography-bible/SKILL.md`):**
+   - **One Scene = One Idea** (`2–4s` ads, `4–8s` stories), arc: `Hook -> Problem -> Solution/Story (2–4 scenes) -> Proof -> CTA`.
+   - **Fixed Arabic RTL Flow:** Right → Left consistently; carry a **Match-Cut Bridge element** (`MatchCutIconBridge`) between key scenes so the video feels like ONE continuous piece.
+   - **Strict Layer Stagger (`2–4f`):** Background (`f=0`) -> Title (`f=3`) -> Icon (`f=6`) -> Subtext (`f=9`).
+   - **Unified Icon Standard:** Exclusively **`@phosphor-icons/react`** (`duotone`, `bold`, or `light` — one consistent weight per video, NEVER mix icon packs!). Icon enters `0% -> 110% -> 100%` overshoot (`IconOvershoot`); text enters slide-up + fade (`ArabicTextRise`); **all elements exit together faster (`6–10f`)**.
+   - **ZERO Linear Easing:** Always use `EASE_ENTER` (`cubic-bezier(0.22, 1, 0.36, 1)`) over `10–15f`, `EASE_EXIT` over `6–10f`, constant `100% -> 105%` `CameraDrift`, motion blur on fast launches, max `1–2` transition motifs per video, locked `30fps` end-to-end. Always reuse `templates/MotionPrimitives.tsx` + `templates/ThmanyahFontStyles.tsx`.
 
 ---
 

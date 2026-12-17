@@ -4,6 +4,7 @@ Read and strictly follow **`AGENTS.md`** in this repository root on every video,
 
 Before starting any video task, load the relevant skill files:
 - Motion & Remotion Cinema Pro: `skills/remotion-motion-pro/SKILL.md`
+- Motion Choreography Bible (Easing, Stagger, Phosphor Icons & Real Screens): `skills/motion-choreography-bible/SKILL.md`
 - Human Arabic Hooks & Scripts (Saudi & Egypt): `skills/human-arabic-scripting/SKILL.md`
 - FFmpeg Mastering & 2fps Visual QA: `skills/ffmpeg-mastering/SKILL.md`
 - Egyptian Market Voices, Reactions & B-Roll: `skills/egypt-market-production-kit/SKILL.md`
