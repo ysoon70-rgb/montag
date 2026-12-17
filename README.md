@@ -30,7 +30,10 @@
 │   ├── Egypt_Identity_Script_Voices.csv        # أصوات ElevenLabs المصرية المعتمدة ودليل اللهجة
 │   ├── Egypt_BRoll_Inventory.csv               # فهرس مكتبة البي رول المصرية (بدون وجوه)
 │   └── Production_Room_20Styles_References.csv # مراجع الـ 20 ستايل تسويقي من تيك توك وإنستقرام
+└── fonts/
+    └── thmanyah/                       # خط ثمانية الرسمي المعتمد (Sans + Serif Display + Serif Text بـ woff2 و otf)
 └── templates/
+    ├── ThmanyahFontStyles.tsx          # مكوّن تحميل خط ثمانية الجاهز مباشرة في Remotion
     ├── TabooCinemaComposition.tsx      # قالب العطور السينمائي (Kling AI + Focus-Pull + Film Burn + صفر مربعات)
     ├── PaymobComposition.tsx           # قالب الشركات B2B (واتساب أصلي + دفع + بنك CIB ملء الشاشة)
     ├── EgyptStoryComposition.tsx       # قالب الستوري تيلينق بالرياكشنات بأصواتها الحقيقية + إعلان فيسبوك/تيك توك

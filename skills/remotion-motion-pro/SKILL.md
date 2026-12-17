@@ -47,7 +47,11 @@ Recommended packages installed in the shared studio `node_modules`:
 ## 4. Pacing, Safe Zones & RTL Precision
 - **Fast Cut Rhythm:** `1.2s–2.3s` per visual beat; `18s–26s` ideal commercial length (`30s–33s` for multi-reaction storytelling).
 - **TikTok / Reels Safe Zones (`1080×1920`):** `top >= 140px`, `bottom >= 290px`, `left/right >= 64px`, lower-right button clearance `>= 130px`.
-- Always set `direction: 'rtl'` explicitly and bundle local `.woff2` fonts (`Alexandria` 400/700/900) in `public/fonts/`.
+- **Official Default Arabic Typeface — Thmanyah (`خط ثمانية`):** Always bundle `fonts/thmanyah/*/woff2/*.woff2` (local master: `D:\Production_Studio\00_Fonts\Thmanyah\`) and import `ThmanyahFontStyles.tsx`:
+  - `ThmanyahSans` (`700/900` headlines, `400/500` UI & sublines) for modern ads, B2B, food, and TikTok/Reels.
+  - `ThmanyahSerifDisplay` (`700/900`) for luxury cinema commercials (perfumes, fashion, storytelling).
+  - `ThmanyahSerifText` (`400/700`) for refined editorial copy.
+- Always set `direction: 'rtl'` explicitly on every Arabic container.
 
 ---
 

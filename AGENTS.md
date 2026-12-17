@@ -11,7 +11,11 @@
 2. **ZERO Tacky Text Formatting:**
    - NEVER use red/yellow mid-sentence text color-switching gimmicks.
    - NEVER put quotation marks (`""`, `«»`), 4-digit fake timers (`00:01`), page numbers (`1/5`), or explanatory labels underneath reactions.
-   - Use pure crisp editorial white (`#FFFFFF`) or soft champagne (`#F3E5CC`) with local `Alexandria` (`400/700/900`) / `Tajawal` `.woff2` fonts, `direction: 'rtl'`, optical focus-pull (`blur(10px -> 0px)`), and soft ambient drop shadow over a subtle gradient vignette.
+   - Use pure crisp editorial white (`#FFFFFF`) or soft champagne (`#F3E5CC`) with the **official studio default Arabic font family: Thmanyah (`خط ثمانية`)** bundled in `fonts/thmanyah/` (`ThmanyahFontStyles.tsx`):
+     - **`ThmanyahSans`** (`300/400/500/700/900`): Default for modern ads, B2B, UI screens, fast-cut TikTok/Reels, and captions.
+     - **`ThmanyahSerifDisplay`** (`300/400/500/700/900`): Luxury cinema headlines (perfumes, storytelling, editorial reveals).
+     - **`ThmanyahSerifText`** (`400/500/700/900`): Narrative subtitles and brand-story copy.
+   - Always set `direction: 'rtl'`, optical focus-pull (`blur(10px -> 0px)`), and soft ambient drop shadow over a subtle gradient vignette.
 3. **ZERO Human Faces on B-Roll / Product Commercials:**
    - Keep B-roll & product commercials strictly **hands-only, product-focused, or atmospheric**. (Human faces appear ONLY inside intentional comedy reaction clips.)
 4. **100% Single-Product & Visual-Script Continuity:**

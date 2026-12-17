@@ -6,5 +6,6 @@ Key non-negotiables:
 - ZERO background music by default and ZERO fake pink-noise page-flip/whoosh SFX. Master pure VO to -14 LUFS.
 - Keep real original audio on Egyptian/Saudi comedy reactions with clean VO pauses (zero voice overlap).
 - ZERO human faces on B-roll or product shots; 100% single-product visual consistency across every cut.
+- Official default Arabic font: Thmanyah Font Family (fonts/thmanyah/ + templates/ThmanyahFontStyles.tsx) — use ThmanyahSans (default ads/B2B/UI/captions), ThmanyahSerifDisplay (luxury/perfume/cinema headlines), and ThmanyahSerifText (storytelling).
 - Load skills from skills/*/SKILL.md, specialist prompts from agents/*.md, Excel/CSV reaction libraries from libraries/, and clean TSX references from templates/.
 - Mandatory full-video 2fps visual QA before delivering any MP4.
